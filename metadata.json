@@ -1,0 +1,5 @@
+{
+  "name": "F1 Driver Performance Dashboard",
+  "description": "A sophisticated analytics dashboard for Formula 1 drivers, featuring career statistics, visual performance trends, and AI-powered data insights using Gemini.",
+  "requestFramePermissions": []
+}
